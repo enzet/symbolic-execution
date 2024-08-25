@@ -1,10 +1,12 @@
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.json.Json
 import java.io.File
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.system.exitProcess
 
 const val STEP: Int = 20
 
@@ -430,10 +432,15 @@ fun main() {
 
     val json = Json { ignoreUnknownKeys = true }
 
-    val config = json.decodeFromString<Config>(File(toolsPath).readText(Charsets.UTF_8))
     val scheme = ColorScheme()
     val xml = XML()
 
+    val config = try {
+        json.decodeFromString<Config>(File(toolsPath).readText(Charsets.UTF_8))
+    } catch (e: SerializationException) {
+        System.err.println("Invalid configuration in `$toolsPath`: $e.")
+        exitProcess(1)
+    }
     val timeline = Timeline(config.tools, scheme, File(diagramConfigurationPath).readLines())
     timeline.draw(xml, outputFilePath)
 }
