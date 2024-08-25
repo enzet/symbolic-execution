@@ -95,6 +95,7 @@ class ColorScheme {
             "PL/I" -> "#6d3b9f"
             "Python" -> "#3572a5"
             "Rosette" -> "#22228f"
+            "Ruby" -> "#701516"
             "SMT-LIB 1.2" -> "#C8DAA4"
             "SMT-LIB 2" -> "#C8DAA4"
             "binary" -> "#887f73"
