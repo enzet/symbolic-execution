@@ -139,6 +139,8 @@ data class ToolPicture(
     var names: List<String> = listOf(),
     /** Tool description. E.g. “Random testing and direct execution”. */
     var descriptions: List<String> = listOf(),
+    /** Tool authors. E.g. “P. Godefroid (B)\nK. Sen (I)”. */
+    var authors: List<String> = listOf(),
 ) {
     private val padding = 10.0
     private val nameHeight = 20.0
@@ -149,6 +151,7 @@ data class ToolPicture(
     init {
         names = if (tool.name == "") listOf() else tool.name.split("\n")
         descriptions = if (tool.description == "") listOf() else tool.description.split("\n")
+        authors = tool.authors.filter { it != "..." }
         size = Vector(
             120.0,
             padding * 2 +
@@ -172,8 +175,8 @@ data class ToolPicture(
     /** Get total height of all bottom elements: tools and authors. */
     fun getBottomHeight(): Double {
         return (tool.uses + tool.based + tool.ir).size * 25 +
-                (if (tool.authors.isNotEmpty()) 5.0 else 0.0) +
-                (tool.authors).size * textHeight
+                (if (authors.isNotEmpty()) 5.0 else 0.0) +
+                (authors).size * textHeight
     }
 
     /** Get total height of all top language element. */
@@ -268,9 +271,9 @@ data class ToolPicture(
                 y += 20.0
             }
         }
-        if (tool.authors.isNotEmpty()) {
+        if (authors.isNotEmpty()) {
             y += 5.0
-            for (author in tool.authors) {
+            for (author in authors) {
                 y += textHeight
                 addText(xml, author, position + Vector(0.0, y))
             }
