@@ -42,7 +42,8 @@
         {
             "name": "Acteve",
             "languages": ["Java"],
-            "url": "https://code.google.com/archive/p/acteve/"
+            "url": "https://code.google.com/archive/p/acteve/",
+            "since": 2011
         },
         {
             "name": "Alt Ergo",
@@ -59,7 +60,11 @@
             ],
             "api": "OCaml",
             "technique": "SAT",
-            "description": "SAT-based SMT solver, Shostak-like and Nelson-Oppen"
+            "description": "SAT-based SMT solver, Shostak-like and Nelson-Oppen",
+            "wikidata": "Q19599372",
+            "github": "OCamlPro/alt-ergo",
+            "url": "https://alt-ergo.ocamlpro.com/",
+            "since": 2014
         },
         {
             "name": "angr",
@@ -87,7 +92,8 @@
             "api": "C++",
             "technique": "DPLL",
             "type": "SMT",
-            "description": "DPLL-based SMT solver, congruence closure"
+            "description": "DPLL-based SMT solver, congruence closure",
+            "since": 2008
         },
         {
             "name": "Beaver",
@@ -102,7 +108,8 @@
             ],
             "description": "SAT-based SMT solver",
             "type": "SMT",
-            "api": "C++"
+            "api": "C++",
+            "since": 2010
         },
         {
             "name": "BitBlaze",
@@ -166,15 +173,19 @@
         },
         {
             "name": "PEBIL",
+            "since": 2010,
+            "until": 2013,
+            "language": ["x86", "x64"],
             "type": "static instrumentation",
             "based": ["ATOM"],
-            "description": "static binary\ninstrumentator",
+            "description": "static binary\ninstrumentator\nfor Linux",
             "languages": ["binary"]
         },
         {
             "name": "CATG",
             "languages": ["Java"],
-            "github": "ksen007/janala2"
+            "github": "ksen007/janala2",
+            "since": 2012
         },
         {
             "name": "Chord",
@@ -349,7 +360,10 @@
             "paper": "dynamorio",
             "description": "dynamic binary\ninstrumentator",
             "since": 2002,
-            "type": "dynamic instrumentation"
+            "type": "dynamic instrumentation",
+            "authors": [
+                "D. Bruening"
+            ]
         },
         {
             "name": "EFFIGY",
@@ -963,7 +977,8 @@
         },
         {
             "name": "Chaff",
-            "type": "SAT"
+            "type": "SAT",
+            "since": 2001
         },
         {
             "name": "zChaff",
@@ -1069,13 +1084,18 @@
         },
         {
             "name": "Debugger",
+            "since": 2010,
             "type": "static symbolic execution",
-            "authors": ["P. Sole", "S. Heelan"]
+            "authors": ["P. Sole", "S. Heelan"],
+            "description": "static symbolic\nexecution,\nreverse\nengeneering",
+            "uses": ["CVC3"]
         },
         {
             "name": "ILLITHID",
+            "since": 2013,
             "type": "static symbolic execution",
-            "authors": ["S. Heelan", "P. Sole", "R. Huizer"]
+            "authors": ["S. Heelan", "P. Sole", "R. Huizer"],
+            "description": "static symbolic\nexecution, finding\nvulnerabilities"
         },
         {
             "name": "DISSECT",
