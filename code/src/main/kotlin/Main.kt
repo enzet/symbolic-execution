@@ -307,7 +307,7 @@ data class ToolPicture(
 /**
  * Shape around all tools with the same affiliation.
  */
-class AffiliationPicture {
+data class AffiliationPicture(val text: String) {
 
     private val padding = Vector(20.0, 20.0)
 
@@ -320,11 +320,22 @@ class AffiliationPicture {
         end.coerceAtLeast(toolPicture.position + toolPicture.size + Vector(0.0, toolPicture.getBottomHeight()))
     }
 
-    fun draw(xml: XML) = xml.add(
-        "rect", (start - padding).toMap() + (end - start + 2.0 * padding).toSizeMap() + mapOf(
-            "opacity" to 0.07, "rx" to 20.0, "fill" to "#816647"
+    fun draw(xml: XML) {
+        xml.add(
+            "text",
+            Vector((start.x + end.x) / 2.0, start.y - 30.0).toMap() + mapOf(
+                "font-family" to "Roboto",
+                "font-size" to 20.0,
+                "fill" to "#363228",
+                "text-anchor" to "middle",
+            ), text.replace("_", " ")
         )
-    )
+        xml.add(
+            "rect", (start - padding).toMap() + (end - start + 2.0 * padding).toSizeMap() + mapOf(
+                "opacity" to 0.07, "rx" to 20.0, "fill" to "#816647"
+            )
+        )
+    }
 
     fun getPolygon(): Polygon = Polygon(arrayListOf(start, Vector(end.x, start.y), end, Vector(start.x, end.y)))
 }
@@ -383,7 +394,7 @@ private data class Timeline(val tools: List<Tool>, val scheme: ColorScheme, val 
 
             } else if (parts.size > 3) {
                 val affiliation = parts[0]
-                val picture = AffiliationPicture()
+                val picture = AffiliationPicture(affiliation)
                 for (i in 2 until parts.size) {
                     toolMap[parts[i]]?.let { picture.add(it) }
                 }
