@@ -26,6 +26,10 @@ enum class ElementType {
     @SerialName("static symbolic execution")
     STATIC_SYMBOLIC_EXECUTION,
 
+    /** Static analysis without symbolic execution. */
+    @SerialName("static analysis")
+    STATIC_ANALYSIS,
+
     /** Satisfiability modulo theories solver. */
     @SerialName("SMT")
     SMT,
@@ -36,6 +40,10 @@ enum class ElementType {
 
     @SerialName("model checker")
     MODEL_CHECKER,
+
+    /** Interactive or deductive theorem prover. */
+    @SerialName("theorem prover")
+    THEOREM_PROVER,
 
     @SerialName("static instrumentation")
     STATIC_INSTRUMENTATION,
@@ -67,10 +75,12 @@ class ColorScheme {
             ElementType.DYNAMIC_INSTRUMENTATION -> "#CFB6E0"
             ElementType.FUZZER -> "#E4E1A8"
             ElementType.MODEL_CHECKER -> "#E0BBBB"
+            ElementType.THEOREM_PROVER -> "#D9C2CF"
             ElementType.SAT -> "#ADC57D"
             ElementType.SMT -> "#C8DAA4"
             ElementType.STATIC_INSTRUMENTATION -> "#E0CFEB"
             ElementType.STATIC_SYMBOLIC_EXECUTION -> "#C4DAD2"
+            ElementType.STATIC_ANALYSIS -> "#C6D3E2"
             ElementType.PAPER -> "none"
             ElementType.DYNAMIC_ANALYSIS_ONE_PATH -> "#D4CD89"
             else -> "#E0DAD5"

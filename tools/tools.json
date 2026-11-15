@@ -34,8 +34,7 @@
             "since": 1994,
             "description": "instrumentation\nframework\n",
             "affiliations": [
-                "Digital Equipment",
-                "California, Berkeley"
+                "Digital Equipment"
             ],
             "type": "static instrumentation"
         },
@@ -43,19 +42,19 @@
             "name": "Acteve",
             "languages": ["Java"],
             "url": "https://code.google.com/archive/p/acteve/",
-            "since": 2011
+            "since": 2012
         },
         {
-            "name": "Alt Ergo",
+            "name": "Alt-Ergo",
             "os": [
                 "Linux",
                 "macOS",
                 "Windows"
             ],
-            "license": "CeCILL-C",
+            "license": "OCamlPro Non-Commercial License (CeCILL-C for older versions)",
             "languages": [
                 "SMT-LIB 1.2",
-                "SMT-LIB_2",
+                "SMT-LIB 2",
                 "polymorphic first-order language"
             ],
             "api": "OCaml",
@@ -64,7 +63,7 @@
             "wikidata": "Q19599372",
             "github": "OCamlPro/alt-ergo",
             "url": "https://alt-ergo.ocamlpro.com/",
-            "since": 2014
+            "since": 2006
         },
         {
             "name": "angr",
@@ -80,7 +79,8 @@
             "languages": ["binary"],
             "github": "BinaryAnalysisPlatform/bap",
             "since": 2011,
-            "type": "dynamic instrumentation"
+            "type": "static analysis",
+            "ir": ["BIL"]
         },
         {
             "name": "Barcelogic",
@@ -108,8 +108,8 @@
             ],
             "description": "SAT-based SMT solver",
             "type": "SMT",
-            "api": "C++",
-            "since": 2010
+            "api": "OCaml",
+            "since": 2009
         },
         {
             "name": "BitBlaze",
@@ -144,10 +144,10 @@
             "paper": "boolector",
             "type": "SMT",
             "languages": [
-                "SMT-LIB",
-                "SMT-LIB_2"
+                "SMT-LIB 1.2",
+                "SMT-LIB 2"
             ],
-            "license": "GPL 3",
+            "license": "MIT",
             "os": "Linux",
             "api": "C",
             "authors": ["R. Brummayer", "A. Biere"],
@@ -160,7 +160,7 @@
             "uses": ["IDA_Pro"],
             "authors": ["A. G. Illera", "F. Oca"],
             "languages": ["x86", "x64"],
-            "since": 2015
+            "since": 2016
         },
         {
             "name": "SANTE",
@@ -175,7 +175,6 @@
             "name": "PEBIL",
             "since": 2010,
             "until": 2013,
-            "language": ["x86", "x64"],
             "type": "static instrumentation",
             "based": ["ATOM"],
             "description": "static binary\ninstrumentator\nfor Linux",
@@ -193,9 +192,9 @@
                 "Javassist",
                 "bddbddb"
             ],
-            "since": 2001,
+            "since": 2006,
             "languages": ["Java"],
-            "type": "concolic"
+            "type": "static analysis"
         },
         {
             "name": "CIVL",
@@ -203,7 +202,7 @@
             "url": "http://vsl.cis.udel.edu/civl/",
             "since": 2015,
             "description": "for concurrency",
-            "type": "concolic",
+            "type": "model checker",
             "authors": ["S. F. Siegel (D)", "Manchun Zheng (D)", "..."]
         },
         {
@@ -219,14 +218,14 @@
             "description": "guided SE to find\nbuffer overflow",
             "uses": ["S2E"],
             "type": "concolic",
-            "authors": ["I. Haller (A)", "A. Slowinksa (A)", "M. Neugsch-", "wandtner (V)", "H. Bos (A)"]
+            "authors": ["I. Haller (A)", "A. Slowinska (A)", "M. Neugsch-", "wandtner (V)", "H. Bos (A)"]
         },
         {
             "name": "BORG",
             "since": 2015,
             "description": "SA and DA\ncombination,\nguided SE to find\nbuffer over-read",
             "uses": ["S2E"],
-            "authors": ["M. Neugsch-", "wandtner (V)", "P. M. Comparetti (L)", "I. Haller (A)", "H. Bos (A)"],
+            "authors": ["M. Neugsch-", "wandtner (V)", "P. Milani Comparetti (L)", "I. Haller (A)", "H. Bos (A)"],
             "type": "concolic"
         },
         {
@@ -268,8 +267,8 @@
             "based": ["CIL"],
             "languages": ["C"],
             "description": "concolic testing",
-            "url": "http://lpsolve.sourceforge.net/",
-            "authors": ["K. Sen", "D. Marinov", "G.Agha"]
+            "url": "http://osl.cs.illinois.edu/software/cute/",
+            "authors": ["K. Sen", "D. Marinov", "G. Agha"]
         },
         {
             "name": "CVC",
@@ -319,7 +318,7 @@
         {
             "name": "CVC4",
             "id": "CVC4_2",
-            "since": 2016,
+            "since": 2014,
             "description": "with string\nconstraints",
             "authors": ["T. Liang (I)", "..."],
             "type": "SMT"
@@ -344,7 +343,7 @@
             "name": "DTA++",
             "since": 2011,
             "languages": ["binary"],
-            "type": "concolic",
+            "type": "DA one path",
             "authors": ["M. Kang (B, CM)", "S. McCamant (B)", "..."]
         },
         {
@@ -352,7 +351,7 @@
             "paper": "dyninst",
             "type": "dynamic instrumentation",
             "description": "dynamic binary\ninstrumentator",
-            "creator": "ParaDyn",
+            "creator": "Paradyn",
             "since": 1999
         },
         {
@@ -397,7 +396,7 @@
             "name": "EXE",
             "since": 2006,
             "uses": ["STP"],
-            "languages": ["binary"],
+            "languages": ["C"],
             "type": "concolic",
             "authors": ["C. Cadar, V. Ganesh", "P. Pawlowski", "D. Engler, D. Dill"]
         },
@@ -430,7 +429,7 @@
         },
         {
             "name": "Memcheck",
-            "type": "model checker"
+            "type": "DA one path"
         },
         {
             "name": "Fx7",
@@ -485,7 +484,7 @@
         },
         {
             "name": "UC-KLEE",
-            "since": 2014,
+            "since": 2015,
             "type": "concolic",
             "languages": ["C", "C++"],
             "based": ["KLEE"],
@@ -542,7 +541,7 @@
             "type": "concolic",
             "url": "http://osl.cs.illinois.edu/software/jcute/",
             "description": "concolic testing",
-            "authors": ["K. Sen", "G.Agha"]
+            "authors": ["K. Sen", "G. Agha"]
         },
         {
             "name": "JDart",
@@ -567,7 +566,7 @@
             "type": "concolic"
         },
         {
-            "name": "Key",
+            "name": "KeY",
             "languages": ["Java"],
             "url": "https://www.key-project.org/"
         },
@@ -581,14 +580,14 @@
             "since": 2008,
             "description": "online DSE,\nconstraint\noptimizations",
             "based": ["LLVM"],
-            "languages": ["bitcode LLVM"],
+            "languages": ["LLVM bitcode"],
             "url": "http://klee.github.io/",
             "type": "concolic",
             "authors": ["C. Cadar", "D. Dunbar", "D. Engler"]
         },
         {
             "name": "Lean",
-            "type": "SMT",
+            "type": "theorem prover",
             "since": 2013,
             "authors": ["L. de Moura", "S. Kong"]
         },
@@ -598,7 +597,7 @@
             "since": 2009,
             "languages": ["binary"],
             "type": "concolic",
-            "authors": ["P. Saxena (B)", "S. McCamant (B)", "P. Poosankam (B, CM)", "D. Song (B)"]
+            "authors": ["P. Saxena (B)", "P. Poosankam (B, CM)", "S. McCamant (B)", "D. Song (B)"]
         },
         {
             "name": "LimeTB",
@@ -615,7 +614,7 @@
             ],
             "languages": ["Fortran"],
             "type": "concolic",
-            "affiliation": [
+            "affiliations": [
                 "Massachusetts"
             ]
         },
@@ -628,7 +627,7 @@
             "license": "proprietary",
             "os": [
                 "Linux",
-                "macOs",
+                "macOS",
                 "Windows"
             ],
             "api": [
@@ -688,7 +687,7 @@
             "type": "SMT"
         },
         {
-            "name": "Nort",
+            "name": "Norn",
             "since": 2014,
             "url": "http://user.it.uu.se/~jarst116/norn/",
             "type": "SMT",
@@ -704,15 +703,13 @@
         },
         {
             "name": "NuSMV",
-            "type": "SMT"
+            "type": "model checker"
         },
         {
             "name": "OpenSMT",
             "type": "SMT",
             "languages": [
-                "Princess native language",
-                "SMT-LIB_2",
-                "TPTP"
+                "SMT-LIB 2"
             ]
         },
         {
@@ -734,16 +731,10 @@
             "authors": ["J. Jeon", "K. K. Micinski", "J. S. Foster"]
         },
         {
-            "name": "PathGrind",
-            "languages": ["binary"],
-            "github": "codelion/pathgrind",
-            "since": 2014
-        },
-        {
             "name": "Pex",
             "since": 2008,
             "languages": [".NET"],
-            "url": "http://pex4fun.com/About.aspx",
+            "url": "https://www.microsoft.com/en-us/research/project/pex-and-moles-isolation-and-white-box-unit-testing-for-net/",
             "uses": ["Z3"],
             "type": "concolic",
             "authors": ["N. Tillmann", "J. de Halleux"]
@@ -754,7 +745,7 @@
             "uses": ["Z3"],
             "description": "regular expressions",
             "since": 2010,
-            "authors": ["M. Veanes", "P. Halleux", "N. Tillmann"]
+            "authors": ["M. Veanes", "P. de Halleux", "N. Tillmann"]
         },
         {
             "name": "Rosette",
@@ -768,7 +759,7 @@
             "name": "PyExZ3",
             "languages": ["Python"],
             "github": "thomasjball/PyExZ3",
-            "since": 2016,
+            "since": 2015,
             "type": "concolic",
             "authors": ["T. Ball", "J. Daniel"]
         },
@@ -793,7 +784,7 @@
             "type": "SMT",
             "based": ["Z3-str"],
             "description": "string solver",
-            "authors": ["Y. Zheng (P)", "X. Zhang (P)", "V. Ganesh (W)"]
+            "authors": ["Minh-Thai Trinh", "Duc-Hiep Chu", "J. Jaffar"]
         },
         {
             "name": "S3P",
@@ -820,7 +811,7 @@
         },
         {
             "name": "SELECT",
-            "since": 1976,
+            "since": 1975,
             "description": "path constraints,\ntest generation,\nassertions check\n",
             "languages": ["Lisp"],
             "authors": [
@@ -841,12 +832,12 @@
         {
             "name": "S2E",
             "languages": ["binary"],
-            "url": "http://s2e.epfl.ch/",
+            "url": "https://s2e.systems/",
             "type": "concolic",
             "based": ["QEMU", "KLEE", "LLVM"],
             "since": 2011,
             "description": "selective symbolic,\nconcrete execution\nframework",
-            "authors": ["G. Candea", "V. Kuznetsov", "V. Chipounov"]
+            "authors": ["V. Chipounov", "V. Kuznetsov", "G. Candea"]
         },
         {
             "name": "STP",
@@ -880,13 +871,8 @@
             "since": 1996,
             "description": "validity checker",
             "type": "SMT",
-            "affiliations": "Stanford",
+            "affiliations": ["Stanford"],
             "authors": ["C. W. Barrett", "D. L. Dill", "J. Levitt"]
-        },
-        {
-            "name": "Symbolic Java Pathfinder",
-            "languages": ["Java"],
-            "url": "https://babelfish.arc.nasa.gov/trac/jpf/wiki/projects/jpf-symbc"
         },
         {
             "name": "SymJS",
@@ -898,9 +884,9 @@
         {
             "name": "ThreadSanitizer",
             "languages": [
-                "c",
-                "cpp",
-                "go"
+                "C",
+                "C++",
+                "Go"
             ],
             "based": ["Valgrind"]
         },
@@ -913,11 +899,6 @@
             "description": "framework for DSE",
             "type": "concolic one path",
             "since": 2015
-        },
-        {
-            "name": "UC KLEE",
-            "since": 2014,
-            "based": ["KLEE"]
         },
         {
             "name": "Valgrind",
@@ -940,7 +921,7 @@
         },
         {
             "name": "WSAT",
-            "alias": "Walksat",
+            "alias": "WalkSAT",
             "description": "stochastic local search",
             "paper": "gsat"
         },
@@ -982,9 +963,9 @@
         },
         {
             "name": "zChaff",
-            "description": "SMT solver based on Chaff algorithm",
+            "description": "SAT solver, implementation of Chaff algorithm",
             "url": "http://www.princeton.edu/~chaff/zchaff.html",
-            "type": "SMT",
+            "type": "SAT",
             "since": 2001,
             "license": "free for noncommercial"
         },
@@ -994,7 +975,7 @@
             "languages": ["C"],
             "type": "concolic",
             "description": "limit loop iterations",
-            "uses": ["CIL", "ECLIPSE"],
+            "uses": ["CIL", "ECLiPSe"],
             "authors": ["N. Williams, B. Marre", "P. Mouy, M. Roger"]
         },
         {
@@ -1019,7 +1000,7 @@
             "name": "Autodafé",
             "since": 2005,
             "affiliations": ["EPFL"],
-            "type": "concolic"
+            "type": "fuzzer"
         },
         {
             "name": "JPF-SE",
@@ -1032,17 +1013,21 @@
             "name": "Symbolic\nPathFinder",
             "id": "Symbolic_PathFinder",
             "since": 2010,
-            "type": "concolic"
+            "type": "concolic",
+            "languages": ["Java"],
+            "github": "SymbolicPathFinder/jpf-symbc"
         },
         {
             "name": "Dytan",
             "since": 2007,
-            "type": "concolic",
+            "type": "DA one path",
             "authors": ["J. Clause", "W. Li", "A. Orso"]
         },
         {
             "name": "Pathgrind",
             "since": 2014,
+            "languages": ["binary"],
+            "github": "codelion/pathgrind",
             "type": "concolic",
             "authors": ["A. Sharma"]
         },
@@ -1055,7 +1040,7 @@
         },
         {
             "name": "PIN",
-            "since": 2007,
+            "since": 2005,
             "type": "dynamic instrumentation",
             "authors": ["Chi-Keung Luk", "R. Cohn", "..."]
         },
@@ -1116,7 +1101,7 @@
         {
             "name": "SMT-LIB",
             "since": 2006,
-            "authors": ["S. Rainse (N)", "C. Tinelli (I)"],
+            "authors": ["S. Ranise (N)", "C. Tinelli (I)"],
             "affiliations": ["Iowa", "Nancy"]
         },
         {
@@ -1128,7 +1113,7 @@
         {
             "name": "Scaling Up\nDPLL(T)\nString Solvers",
             "id": "ScalingUp",
-            "authors": ["M. Woo", "C. Barrett", "D. Brumley", "T. Liang", "..."],
+            "authors": ["A. Reynolds", "M. Woo", "C. Barrett", "D. Brumley", "T. Liang", "C. Tinelli"],
             "type": "paper",
             "since": 2017
         },
@@ -1150,7 +1135,7 @@
             "name": "Replayer",
             "since": 2006,
             "description": "execution replay\nfor dialog program",
-            "authors": ["D. Brumley", "J. Newsome", "J. Franklin"],
+            "authors": ["J. Newsome", "D. Brumley", "J. Franklin", "D. Song"],
             "type": "concolic",
             "uses": ["STP", "Valgrind"]
         },
@@ -1186,12 +1171,12 @@
             "description": "fuzzer",
             "languages": ["C", "C++"],
             "type": "fuzzer",
-            "since": 2017,
+            "since": 2016,
             "authors": ["K. Serebryany"]
         },
         {
             "name": "AFLFast",
-            "since": 2017,
+            "since": 2016,
             "description": "coverage-based\ngreybox fuzzing,\nMarkov chains",
             "based": ["AFL"],
             "authors": ["M. Böhme", "Van-Thuan Pham", "..."],
