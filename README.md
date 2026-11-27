@@ -13,7 +13,7 @@ ones.
 See the latest version in
 [`symbolic-execution.svg`](diagram/symbolic-execution.svg).
 
-![Preview](https://raw.github.com/enzet/symbolic-execution/master/diagram/symbolic-execution.png)
+![Preview](https://raw.github.com/enzet/symbolic-execution/main/diagram/symbolic-execution.png)
 
 The [symbolic execution timeline](diagram/symbolic-execution.svg) highlights key
 tools and concepts in pure symbolic execution, dynamic symbolic execution
@@ -24,7 +24,7 @@ black-box fuzzing, taint data tracking, and other dynamic analysis techniques.
 
 See the latest version in [`solving.svg`](diagram/solving.svg).
 
-![Preview](https://raw.github.com/enzet/symbolic-execution/master/diagram/solving.png)
+![Preview](https://raw.github.com/enzet/symbolic-execution/main/diagram/solving.png)
 
 The [solving timeline](diagram/solving.svg) showcases major SAT and SMT
 techniques and solvers, including those not directly related to symbolic
@@ -47,7 +47,7 @@ diagram:
 ## Design
 
 We use colors from
-[GitHub Linguist](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
+[GitHub Linguist](https://github.com/github/linguist/blob/main/lib/linguist/languages.yml)
 for input languages.
 
 ## Contribution to SVG files
