@@ -1,0 +1,29 @@
+% Timeline diagram generated from `tools/tools.json` and `diagram/config`.
+%
+% Build from the repository root with `latex/build.sh`, or:
+%
+%     lualatex --output-directory=output latex/timeline.tex
+
+\documentclass[border=20pt]{standalone}
+
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+% Font and font sizes come from `config.json`.
+\directlua{require("latex/timeline").preamble()}
+
+\tikzset{
+  chip/.style={
+    rounded corners=2.5pt,
+    minimum height=20pt,
+    inner xsep=10pt,
+    inner ysep=0pt,
+    text depth=0pt,
+  },
+}
+
+\begin{document}
+\directlua{require("latex/timeline").draw()}
+\end{document}

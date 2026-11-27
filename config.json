@@ -1,0 +1,96 @@
+{
+    "style": {
+        "font": "Roboto",
+        "font size": 12,
+        "name font size": 20,
+        "text color": "#363228",
+        "default type color": "#E0DAD5",
+        "paper border color": "#888888",
+        "affiliation color": "#816647",
+        "affiliation opacity": 0.07
+    },
+    "layout": {
+        "step": 20,
+        "box width": 120,
+        "padding": 10,
+        "name height": 20,
+        "text height": 14,
+        "chip height": 20,
+        "default year": 1994,
+        "start year": 1906,
+        "year heights": [
+            {"until": 1990, "height": 2},
+            {"until": 2000, "height": 20},
+            {"until": 2001, "height": 40},
+            {"until": 2004, "height": 60}
+        ],
+        "year height": 140
+    },
+    "languages": {
+        ".NET": "#178600",
+        "C": "#555555",
+        "C++": "#f34b7d",
+        "Fortran": "#4d41b1",
+        "Java bytecode": "#B07219",
+        "Java": "#B07219",
+        "JavaScript": "#F1E05A",
+        "Lisp": "#3fb68b",
+        "PL/I": "#6d3b9f",
+        "Python": "#3572a5",
+        "Rosette": "#22228f",
+        "Ruby": "#701516",
+        "SMT-LIB 1.2": "#C8DAA4",
+        "SMT-LIB 2": "#C8DAA4",
+        "binary": "#887f73",
+        "default": "#888888"
+    },
+    "types": {
+        "concolic": {
+            "description": "Concolic (dynamic symbolic execution) with path exploration",
+            "color": "#E4D3C2"
+        },
+        "concolic one path": {
+            "description": "Concolic (dynamic symbolic execution) within one path.",
+            "color": "#CAB7A3"
+        },
+        "static symbolic execution": {
+            "color": "#C4DAD2"
+        },
+        "static analysis": {
+            "description": "Static analysis without symbolic execution.",
+            "color": "#C6D3E2"
+        },
+        "SMT": {
+            "description": "Satisfiability modulo theories solver.",
+            "color": "#C8DAA4"
+        },
+        "SAT": {
+            "description": "Satisfiability solver.",
+            "color": "#ADC57D"
+        },
+        "model checker": {
+            "color": "#E0BBBB"
+        },
+        "theorem prover": {
+            "description": "Interactive or deductive theorem prover.",
+            "color": "#D9C2CF"
+        },
+        "static instrumentation": {
+            "color": "#E0CFEB"
+        },
+        "dynamic instrumentation": {
+            "color": "#CFB6E0"
+        },
+        "fuzzer": {
+            "color": "#E4E1A8"
+        },
+        "paper": {
+            "description": "White paper without instrument",
+            "color": "none"
+        },
+        "DA one path": {
+            "description": "Dynamic analysis within one execution path",
+            "color": "#D4CD89"
+        }
+    }
+}
