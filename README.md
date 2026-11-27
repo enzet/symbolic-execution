@@ -1,9 +1,10 @@
 # Timeline diagrams
 
-This repository contains manually drawn diagrams with timelines, as well as
-Kotlin code for generating similar types of diagrams. However, please note that
-the code is not fully functional yet and currently produces diagrams that are
-graphically less refined compared to the manually created ones.
+This repository contains manually drawn diagrams with timelines, as well as a
+Lua generator (run by LuaLaTeX) for similar types of diagrams. However, please
+note that the generator is not fully functional yet and currently produces
+diagrams that are graphically less refined compared to the manually created
+ones.
 
 ## Manually drawn diagrams
 
@@ -74,10 +75,34 @@ svgo diagram/symbolic-execution.svg \
 
 ## Automatic diagram generation
 
-The repository also includes Kotlin code that automatically generates similar
-diagrams using the [`tools.json`](tools/tools.json) file, which contains
-descriptions of the tools, and a [`config`](diagram/config) file that guides the
-generator on how to arrange and draw the elements.
+The repository also includes a Lua generator,
+[`timeline.lua`](latex/timeline.lua), that automatically generates similar
+diagrams. It runs inside LuaLaTeX and emits TikZ code into
+[`timeline.tex`](latex/timeline.tex). It uses:
+  - [`tools.json`](tools/tools.json), which contains descriptions of the tools,
+  - [`config`](diagram/config), which guides the generator on how to arrange
+    and draw the elements, and
+  - [`config.json`](config.json), which sets style and layout parameters
+    (fonts, sizes, geometry) and colors for tool types and languages.
+
+### Building
+
+Requirements:
+  - a TeX distribution with LuaLaTeX and the `fontspec`, `microtype`, `xcolor`,
+    `tikz`, and `standalone` packages (e.g. TeX Live or MacTeX),
+  - the [Roboto](https://fonts.google.com/specimen/Roboto) font (or another
+    font set in `config.json`),
+  - [Inkscape](https://inkscape.org/en/) (optional, for SVG export).
+
+Run from the repository root:
+
+```shell
+latex/build.sh
+```
+
+This writes `output/timeline.pdf` and, if Inkscape is available,
+`output/timeline.svg`. All generated files go to the `output/` directory, which
+is ignored by Git and can be safely deleted.
 
 ### Tools structure
 
